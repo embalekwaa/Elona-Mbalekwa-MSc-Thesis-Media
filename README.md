@@ -24,7 +24,7 @@ Western Cape (UWC).
 ## Demo videos
 
 - **logAR(ithms):** [logARithms-AR-demo.mp4](logarithms-AR/demo-videos/logARithms-AR-demo.mp4) (6 min 51 s, iPhone screen recording)
-- **LogX Lab:** to follow, in [`LogX-Lab-VR/demo-videos`](LogX-Lab-VR/demo-videos)
+- **LogX Lab:** [LogX-Lab-VR-demo.mp4](LogX-Lab-VR/demo-videos/LogX-Lab-VR-demo.mp4) (20 min, recorded on the Meta Quest 3)
 
 GitHub plays short videos in the browser; for these longer ones, open the file and click
 **View raw** (or the download button) to watch it.
