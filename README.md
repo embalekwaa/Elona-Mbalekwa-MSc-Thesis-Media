@@ -1,6 +1,6 @@
 # Elona Mbalekwa: MSc thesis media
 
-Media accompanying the MSc thesis by Elona Mbalekwa (University of the Western Cape) on augmented reality (AR) and virtual reality (VR) for
+Media accompanying the MSc thesis by Elona Mbalekwa on augmented reality (AR) and virtual reality (VR) for
 teaching logarithmic and exponential functions to first-year students at the University of the
 Western Cape (UWC).
 
