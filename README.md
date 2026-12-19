@@ -24,11 +24,7 @@ Western Cape (UWC).
 ## Demo videos
 
 - **logAR(ithms):** [logARithms-AR-demo.mp4](logarithms-AR/demo-videos/logARithms-AR-demo.mp4) (6 min 51 s, iPhone screen recording)
-- **LogX Lab** (recorded on the Meta Quest 3, in four parts):
-  1. [Opening and the Exponent Laws Challenge](LogX-Lab-VR/demo-videos/LogX-Lab-VR-demo-1-opening-and-Exponent-Laws-Challenge.mp4) (5 min 28 s)
-  2. [Function Lab: graphs, surfaces and inverses](LogX-Lab-VR/demo-videos/LogX-Lab-VR-demo-2-Function-Lab-graphs-and-surfaces.mp4) (3 min 34 s)
-  3. [Function Lab: challenges, part 1](LogX-Lab-VR/demo-videos/LogX-Lab-VR-demo-3-Function-Lab-challenges-1.mp4) (4 min 44 s)
-  4. [Function Lab: challenges, part 2](LogX-Lab-VR/demo-videos/LogX-Lab-VR-demo-4-Function-Lab-challenges-2.mp4) (4 min 46 s)
+- **LogX Lab:** [LogX-Lab-VR-demo.mp4](LogX-Lab-VR/demo-videos/LogX-Lab-VR-demo.mp4) (20 min, recorded on the Meta Quest 3)
 
 GitHub plays short videos in the browser; for these longer ones, open the file and click
 **View raw** (or the download button) to watch it.
