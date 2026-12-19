@@ -21,6 +21,14 @@ Western Cape (UWC).
 | [`testing`](testing) | Automated test results of both applications and the AI tutor's response times |
 | [`code-snapshots`](code-snapshots) | Screenshots of key source code (Appendices C and D of the thesis) |
 
+## Demo videos
+
+- **logAR(ithms):** [logARithms-AR-demo.mp4](logarithms-AR/demo-videos/logARithms-AR-demo.mp4) (6 min 51 s, iPhone screen recording)
+- **LogX Lab:** to follow, in [`LogX-Lab-VR/demo-videos`](LogX-Lab-VR/demo-videos)
+
+GitHub plays short videos in the browser; for these longer ones, open the file and click
+**View raw** (or the download button) to watch it.
+
 ## logAR(ithms) (AR)
 
 | | | | |
